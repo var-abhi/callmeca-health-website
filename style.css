@@ -1,0 +1,1153 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 71.25rem;
+    margin: 0 auto;
+    height: 100%;
+}
+
+/* HEADER NOTIFICATION BAR START */
+
+.notification-bar {
+    background-color: #fff7e8;
+    height: 100%;
+    padding: 0.625rem 0.625rem;
+}
+
+.notification-bar-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+
+}
+
+.bar-left-item {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 0.8125rem;
+}
+
+.bar-left-item a:hover {
+    color: #fe702c;
+    transition-duration: 0.3s;
+}
+
+.bar-left-item .vertical-bar {
+    height: auto;
+    min-height: 0.625rem;
+    width: 1px;
+    border-right: 1px solid black;
+}
+
+.bar-left-item a {
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.bar-left-item h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.read-more-btn {
+    padding: 1rem 2.0625rem;
+    background-color: #14160f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.read-more-btn:hover {
+    background-color: #fe702c;
+    transition-duration: 0.8s;
+}
+
+
+/* HEADER NOTIFICATION BAR END */
+
+
+/* HEADER SECTION START */
+
+.header-section {
+    background-color: #3b432c;
+    padding: 1.1rem 0;
+}
+
+.header-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+nav ul {
+    display: flex;
+    gap: 18px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #999b87;
+    list-style: none;
+}
+
+nav ul li {
+    padding: 0.3125rem;
+}
+
+#services,
+#pages {
+    position: relative;
+}
+
+#services:hover,
+#pages:hover,
+li:hover {
+    color: #fe702c;
+}
+
+#services-drop,
+#pages-drop {
+    position: absolute;
+    display: none;
+    background-color: #3b432c;
+    top: 30px;
+    padding: 0.625rem;
+    min-width: 10rem;
+    font-size: 1rem;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+    transform: translateY(0px);
+}
+
+#services:hover #services-drop,
+#pages:hover #pages-drop {
+    display: block;
+    opacity: 1;
+    transform: translateY(10px);
+
+}
+
+#services-drop li {
+    font-size: 1rem;
+    font-weight: 800;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    white-space: nowrap;
+}
+
+#services-drop li:hover,
+#pages-drop li:hover {
+    color: #fe702c;
+
+}
+
+
+/* BANNER SECTION START */
+
+.banner-full-container {
+    background-color: transparent;
+    background-image: linear-gradient(180deg, #fff7e8 70%, white 70%);
+    min-height: 68rem;
+    margin: 0px auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 78.75rem;
+    max-height: 100%;
+    height: 22rem;
+    gap: 80px 80px;
+    animation: banner 2s ease 1;
+
+}
+
+@keyframes banner {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0%);
+        opacity: 1;
+    }
+}
+
+.banner-left-image img,
+.banner-right-image img {
+    border: none;
+    border-radius: 30px;
+}
+
+.banner-left-image p {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.banner-left-image {
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.banner-right-image {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+
+
+}
+
+.banner-content h2 {
+    font-size: 0.938rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #3b432c;
+}
+
+#banner-heading {
+    font-size: 4rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+    color: #14160f;
+    margin-top: 1.25rem;
+
+}
+
+#banner-paragraph {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    font-weight: 300;
+    color: #353532;
+    padding-bottom: 1.25rem;
+}
+
+.banner-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.book {
+    padding: 1rem 2.0625rem;
+    background-color: #fe702c;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.book:hover {
+    background-color: #000000;
+    transition-duration: 0.8s;
+}
+
+.learn {
+    padding: 1rem 2.0625rem;
+    background-color: #14160f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.learn:hover {
+    background-color: #fe702c;
+    transition-duration: 0.8s;
+}
+
+.straight-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 100%;
+    min-height: 1088px;
+}
+
+/* THREE CONTAINER SECTION */
+
+
+.special-details {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.first-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: #3b432c;
+    border-radius: 20px;
+    min-width: 269px;
+    max-width: 269px;
+
+}
+
+.first-box h1 {
+    color: white;
+    font-size: 3.5rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.first-box div h3 {
+    color: white;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+
+.first-box div p {
+    color: #FFFFFF7A;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.7rem;
+}
+
+.small-icon img {
+    display: inline-block;
+    border: none;
+    border-radius: 50%;
+}
+
+#small2 {
+    margin-left: -0.9375rem;
+}
+
+#small3 {
+    margin-left: -0.9375rem;
+}
+
+.second-box img {
+    display: block;
+    border-radius: 20px;
+}
+
+.third-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-height: 100%;
+    text-align: left;
+    background-color: #3b432c;
+    border-radius: 20px;
+    min-width: 269px;
+    max-width: 269px;
+
+}
+
+.third-box #space {
+    margin: 0px 40px;
+}
+
+.third-box img {
+    height: 20px;
+    width: 20px;
+}
+
+.time-box {
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fbfd86;
+    border: none;
+    border-radius: 50%;
+}
+
+.third-box h2 {
+    color: white;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    padding: 20px 0px;
+    line-height: normal;
+}
+
+.third-box p {
+    color: #FFFFFF7A;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.7rem;
+}
+
+/* ABOUT SECTION START */
+.about-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    min-height: 919px;
+    height: 100%;
+}
+
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-left-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 600px;
+}
+
+.left-top-content h3 {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    color: #3b432c;
+}
+
+.left-top-content h1 {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 3.4rem;
+    line-height: 1.2em;
+
+
+}
+
+.left-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.about-care div img {
+    width: 25px;
+    height: 25.50px;
+    color: #fe702c;
+}
+
+.about-care div {
+    background-color: #3b432c;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-care h3 {
+    font-size: 1.5rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    padding-top: 15px;
+}
+
+.about-care p {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    padding-top: 15px;
+}
+
+
+.about-right-content {
+    max-width: 400px;
+}
+
+.right-top-item {
+    width: 400px;
+    height: 290px;
+}
+
+.right-top-item img {
+    object-fit: contain;
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+}
+
+.right-mid-item h2 {
+    font-size: 1.5rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    margin-top: 20px;
+}
+
+.right-mid-item p {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    margin-top: 20px;
+}
+
+.about-btn {
+    padding: 16px 33px;
+    background-color: #fe702c;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    margin-top: 20px;
+}
+
+.about-btn:hover {
+    background-color: #000000;
+    transition-duration: 0.8s;
+}
+
+.logo-container {
+    overflow-x: hidden;
+}
+
+.logo-container h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    animation: logos 14s linear infinite reverse;
+
+}
+
+@keyframes logos {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+
+}
+
+/* <!-- CARE COMES HOME SECTION START --> */
+.care-main-container {
+    background-color: #fbfd86;
+    min-height: 1043px;
+}
+
+.care-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    min-height: 1043px;
+    gap: 80px;
+    padding-top: 7.5rem;
+}
+
+.care-top-section {
+    text-align: center;
+}
+
+.care-top-section h1 {
+    font-size: 4rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.care-top-section h3 {
+    font-size: 0.938rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    color: #3b432c;
+}
+
+.care-mid-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+
+}
+
+.mid-first-box {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.mid-first-image img {
+    border: none;
+    border-radius: 30px;
+}
+
+.mid-first-heading h2 {
+    padding-left: 20px;
+    padding-bottom: 20px;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.mid-first-heading p {
+    padding-left: 20px;
+    padding-bottom: 20px;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 0.8rem;
+}
+
+.care-bottom-section {
+    text-align: center;
+}
+
+.care-bottom-section p {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    color: #3b432c;
+}
+
+/* CALLMECA FEATURES SECTION START  */
+
+.callmeca-feature-container {
+    background-color: #fff7e8;
+    height: 54.99625rem;
+}
+
+.callmeca-feature-section {
+    display: flex;
+    height: 100%;
+    gap: 100px;
+    padding: 7.5rem 0rem;
+}
+
+.big-doctor-image img {
+    border: none;
+    border-radius: 30px;
+}
+
+.features-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.features-section h3 {
+    font-size: 0.938rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #3b432c;
+}
+
+.features-section h1 {
+    font-size: 3.375rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    line-height: 4rem;
+}
+
+.feature-one {
+    display: flex;
+}
+
+.feature-one div h2 {
+    font-size: 1.5rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+}
+
+.feature-one div p {
+    font-size: 0.9rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    color: #353532;
+    padding: 15px 0px;
+}
+
+.feature-one span {
+    background-color: #3b432c;
+    width: 47px;
+    height: 27px;
+    border: none;
+    border-radius: 50%;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.feature-one span:hover {
+    background-color: #fe702c;
+    transition-duration: 0.5s;
+}
+
+.feature-one span img {
+    width: 9px;
+    height: 9px;
+}
+
+/* CALLMECA FEATURES SECTION END  */
+
+
+/* CALLMECA EXPERIENCE SECTION START HERE  */
+
+
+.experiance-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 866px;
+}
+
+.experiance-section-first {
+    width: 519px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.experiance-section-first div h2 {
+    font-size: 0.9rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    color: #353532;
+}
+
+.experiance-section-first div h1 {
+    font-size: 3.3rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+    padding: 10px 0px;
+}
+
+.diagnostics {
+    display: flex;
+    justify-content: space-between;
+}
+
+.diagnostics h3,
+.percentage {
+
+    font-size: 1.3rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+
+}
+
+.progress-bar {
+    background-color: #fff7e8;
+    height: 15px;
+    margin: 15px 0px;
+}
+
+.progress-bar div {
+    background-color: #fbfd86;
+    height: 15px;
+
+}
+
+.first-bar {
+    width: 95%;
+}
+
+.second-bar {
+    width: 90%;
+}
+
+.third-bar {
+    width: 88%;
+}
+
+.experiance-section-first p {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.experiance-photo img {
+    border: none;
+    border-radius: 30px;
+}
+
+.experiance-section-second {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.experiance-right-bottom-item {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+    height: 210px;
+    width: 519px;
+}
+
+.bottom-items {
+    width: 210px;
+    height: 210px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.bottom-items .svgs {
+    height: 100px;
+    width: 100px;
+    background-color: #fe702c;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-items div h2 {
+    font-size: 1.2rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.bottom-items div p {
+    font-size: 0.7rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    padding-top: 10px;
+}
+
+.vertical-bar-second {
+    width: 0.7px;
+    height: 80px;
+    background-color: #353532;
+    opacity: 0.3;
+}
+
+/* CALLMECA EXPERIENCE SECTION END HERE  */
+
+/* CUSTOMERS REVIEWS SECTION START HERE */
+.cutomers-review-container {
+    background-color: #fff7e8;
+    height: 1039px;
+}
+
+.customer-review-section {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.reviews-heading {
+    text-align: center;
+}
+
+.reviews-heading h2 {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    color: #3b432c;
+}
+
+.reviews-heading h1 {
+    font-size: 4rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #14160f;
+    padding-top: 20px;
+}
+
+.customers-review-details {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.first-line-review {
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-patient img {
+    border: none;
+    border-radius: 30px;
+}
+
+.about-patient {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.about-patient div h2 {
+    font-size: 1.2rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #14160f;
+}
+
+.about-patient div p {
+    font-size: 0.8rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #fe702c;
+}
+
+/* CUSTOMERS REVIEWS SECTION END HERE */
+/* SPECIALTY SECTION START HERE */
+
+.specialty-container {
+    height: 877px;
+    background-color: #fbfd86;
+}
+
+.specialty-section {
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    gap: 60px;
+    padding: 8rem 0rem;
+}
+
+.specialty-section-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.specialty-section-left div h2 {
+    font-size: 1rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #3b432c;
+    text-transform: uppercase;
+
+}
+
+.specialty-section-left div h1 {
+    font-size: 3.4rem;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #14160f;
+}
+
+.specialty-section-left div p {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #14160f;
+    line-height: 25px;
+}
+
+.quick-response {
+    display: flex;
+    gap: 30px;
+}
+
+.quick-response div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.quick-response div h2 {
+    font-size: 1.4rem;
+    display: inline-block;
+    text-transform: capitalize;
+    color: #000000;
+}
+
+.medical {
+    display: flex;
+    gap: 20px;
+
+}
+
+.medical div h2 {
+    font-size: 1rem;
+    color: #fe702c;
+}
+
+.staff {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.staff #para {
+    font-size: 0.8rem;
+
+}
+
+.specialty-section-right img {
+    border: none;
+    border-radius: 30px;
+}
+
+/* SPECIALTY SECTION END HERE */
+
+/*FOOTER START FROM HERE */
+.footer-container {
+    background-color: #3b432c;
+    height: 435px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 4rem 0rem;
+}
+
+.footer-left-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-left-items h3 {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #FFFFFF7A;
+    line-height: 25px;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.footer-left-items #phone-icon {
+    width: 17px;
+    height: 17px;
+
+}
+
+.phone-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #FFFFFF;
+}
+
+.phone-box h2 {
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1rem;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-circle {
+    width: 28px;
+    height: 28px;
+    background-color: #fbfd86;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-circle svg {
+    opacity: 0.8;
+}
+
+.footer-right-items {
+    display: flex;
+    gap: 30px;
+}
+
+.company {
+    line-height: 2.2rem;
+}
+
+.company h2 {
+    font-size: 1.3rem;
+    color: #FFFFFF;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+}
+
+.company ul li {
+    font-size: 1rem;
+    color: #FFFFFF;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #FFFFFF7A;
+}
+
+.company ul {
+    list-style: none;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #FFFFFF7A;
+    padding-top: 1.8rem;
+}
+
+.copyright {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.copyright div {
+    height: 7px;
+    width: 0.8px;
+    background-color: #FFFFFF7A;
+}
+
+.copyright h3 {
+    font-size: 0.9rem;
+    color: #FFFFFF;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #FFFFFF7A;
+    font-weight: 400;
+}
+
+.terms {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.terms h3 {
+    font-size: 0.9rem;
+    color: #FFFFFF;
+    font-family: domine, Georgia, 'Times New Roman', Times, serif;
+    color: #FFFFFF7A;
+    font-weight: 400;
+}
+
+.terms div {
+    height: 7px;
+    width: 0.8px;
+    background-color: #FFFFFF7A;
+}
+
+/* FOOTER END FROM HERE  */
+
+
+
+/* MEDIA QUERY SECTION */
+

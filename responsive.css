@@ -1,0 +1,128 @@
+@media only screen and (max-width: 1180px) {
+    .container{
+        width: 100%;
+        height: auto;
+        max-width: 1025PX;
+
+    }
+    .notification-bar {
+        display: none;
+    }
+    nav ul {
+    font-size: 1rem;
+    flex-wrap: wrap;
+
+}
+.header-items {
+    padding: 20px 15px;
+
+}
+
+    .banner {
+
+        height: auto;
+        width: 100%;
+
+        flex-wrap: wrap;
+    }
+
+    .banner .banner-left-image {
+        order: 2;
+        flex-basis: 50%;
+        
+    }
+
+    .banner .banner-content {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .banner .banner-right-image {
+        order: 3;
+        flex-basis: 50%;
+    }
+    .special-details {
+    flex-direction: column;
+    align-items: center;
+    max-width: 635px;
+    margin: 0 auto;
+    gap: 20px;
+    padding: 20px 0px;
+}
+.first-box {
+    min-width: 100%;
+    min-height: 319px;
+}
+.second-box {
+    min-width: 100%;
+    min-height: 319px;
+}
+.second-box img{
+    width: 100%;
+}
+.third-box {
+    min-width: 100%;
+    min-height: 319px;
+}
+.care-mid-section {
+    flex-wrap: wrap;
+}
+.first-line-review {
+    justify-content: space-around;
+    flex-direction: column;
+}
+.callmeca-feature-section {
+    flex-direction: column;
+}
+.experiance-section {
+   flex-direction: column;
+   width: 100%;
+   height: auto;
+   overflow: hidden;
+}
+.first-patient{
+    align-items: center;
+}
+.specialty-section {
+   flex-direction: column;
+}
+.about-section {
+   flex-direction: column;
+}
+.footer-right-items {
+    flex-direction: column;
+}
+.about-left-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px ;
+}
+.left-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.about-care{
+    /* text-align: center; */
+
+    justify-content: center;
+}
+.big-doctor-image img {
+    width: 100%;
+}
+.experiance-section-first{
+    width: 100%;
+}
+.experiance-photo {
+    width: 100%;
+}
+.experiance-photo img {
+    width: 100%;
+    object-fit: fill;
+}
+.callmeca-feature-section {
+
+    height: auto;
+}
+}
